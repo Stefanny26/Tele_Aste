@@ -1,0 +1,44 @@
+# Variables y secretos
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Certificados y claves privadas
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Respaldos
+*.backup
+*.backup.*
+*.bak
+*.bak.*
+*.old
+*.orig
+*~
+
+# Datos y registros
+*.log
+*.pcap
+*.pcapng
+*.sqlite
+*.sqlite3
+*.db
+
+# Dependencias y caché
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.pytest_cache/
+
+# Repositorios Git anidados
+**/.git/

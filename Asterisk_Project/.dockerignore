@@ -1,0 +1,15 @@
+.env
+.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.git/
+*.sql
+compose.yaml
+Dockerfile
+*.md
+.dockerignore
+.gitignore
+# Respaldos y archivos temporales
+*.backup*
+*.bak*
